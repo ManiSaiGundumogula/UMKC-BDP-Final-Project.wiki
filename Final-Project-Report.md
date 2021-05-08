@@ -1,5 +1,3 @@
-Welcome to the UMKC-BDP-Final-Project wiki!
-
 
 ## Project Description:
 ## 1. Project Title and Team Members: 
@@ -148,36 +146,34 @@ Implementation
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/10.png?raw=true)
  
-### b) The count of the tweets is performed using Spark actions and transformations. The query provides the number of job losses in each of the provided sectors as enlisted below. 
-
-![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/11.png?raw=true)
 
  
-### c) Spark Sql query to determine the loss of jobs in IT sector using tweets data
+### b) Spark Sql query to determine the loss of jobs in IT sector using tweets data
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/12.png?raw=true)
 
-### d) Spark Sql query to determine the impact of unemployment in construction sector using tweets data
+### c) Spark Sql query to determine the impact of unemployment in construction sector using tweets data
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/13.png?raw=true)
  
-### e) Spark Sql query to determine the impact of unemployment in marketing sector using tweets data
+### d) Spark Sql query to determine the impact of unemployment in marketing sector using tweets data
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/14.png?raw=true)
  
-### f) Spark Sql query to determine the impact of unemployment in Pharmaceutical sector using tweets data
+### e) Spark Sql query to determine the impact of unemployment in Pharmaceutical sector using tweets data
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/15.png?raw=true)
  
-### g) Spark Sql query to determine the impact of unemployment in Banking sector using tweets data  
+### f) Spark Sql query to determine the impact of unemployment in Banking sector using tweets data  
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/16.png?raw=true)
 
-### h) Query to determine the location of top 10 tweets
+### g) Query to determine the location of top 10 tweets
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/17.jpg?raw=true)
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/17.jpg?raw=true)
+
 
 ## Step 2: Perform Sentiment Analysis
 ### a) Sentiment Analysis Graph
@@ -241,6 +237,21 @@ Implementation
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Results/5.png?raw=true)
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Results/6.png?raw=true)
+
+## Result 5: Total number of tweets corresponding to unemployment due to COVID-19
+
+![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/11.png?raw=true)
+
+
+## Result 6: The count of the tweets is performed using Spark actions and transformations. The query provides the number of job losses in each of the provided sectors as enlisted below. 
+
+![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Results/spark%20sql.JPG?raw=true)
+ 
+## Result 7: Total number of tweets corresponding to unemployment due to COVID-19 in China
+
+![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Results/7.jpeg?raw=true)
+
+![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Results/china.jpg?raw=true)
  
 ## Project Management
 ### Implementation Status Report 
@@ -270,6 +281,9 @@ Loading Data into Solr and implement queries on Solr Mani Sai Gundumogula
 ### Mani Sai Gundumogula – 25%
 ### Devna Chaturvedi – 25%
 ### Yugandhar Yarava – 25%
+
+## Conclusion:
+### For the project execution we started by collecting data from twitter using Twitter API. After that we used the big data tools to analyze the data and find patterns between job loss, unemployment due to covid-19. The results obtained from the analysis display a strong pattern and impact of covid – 19 related job losses in various sector in countries like India, USA and China. The big data tools used for data analysis Spark, Hadoop – Hive queries and sentiment analysis using matplot library for visualization. 
 
 
 ## Assignment 1 – Story Telling 
